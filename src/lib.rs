@@ -8,4 +8,4 @@ pub mod error;
 pub mod tracker;
 
 pub use error::TrackerError;
-pub use tracker::{is_hex_address, normalize_address, parse_line, Transaction};
+pub use tracker::{is_hex_address, normalize_address, parse_line, GapReport, Transaction};
